@@ -1,8 +1,10 @@
 import java.util.*;
-public class Patterns {
+public class HollowRectangle {
     public static void main (String args[]){
         Scanner sc = new Scanner(System.in);
+        System.out.println("Enter Rows (n):");
         int n = sc.nextInt();
+        System.out.println("Enter columns (m):");
         int m = sc.nextInt();
 
     //outer loop
