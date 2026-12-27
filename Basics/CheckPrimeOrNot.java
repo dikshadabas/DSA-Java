@@ -7,7 +7,7 @@ public class CheckPrimeOrNot {
         for(int i=2 ; i<=n/2 ; i++){
             if(n % i == 0){
                 isPrime = false;
-            break;}
+            break;} //This will not check it further once a divisor is found
         }
             if(isPrime){
                 if(n==1){System.out.println("This is neither Prime nor Composite");}
